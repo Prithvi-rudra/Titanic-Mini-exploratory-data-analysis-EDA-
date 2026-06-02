@@ -55,4 +55,4 @@ The goal is to clean the dataset, analyze survival patterns, and create visualiz
 
 ## Author
 
-Prithvi S
+John Prithvi Sadanand
